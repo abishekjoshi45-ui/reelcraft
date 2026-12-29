@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+work/
+output/
+raw/
+inspection*/
+*.wav
+*.mov
+*.mp4
+!examples/*.mp4
+!docs/assets/*.mp4

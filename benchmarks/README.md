@@ -1,0 +1,3 @@
+# Local verification
+
+Development preview validation: 13 unit/integration tests passed on the local environment. Tests cover valid and invalid cue timelines, required text, all motif names, deterministic synthesized sound effects, copying without overwrite, source frame/audio extraction, and a 2-second MP4 preview render. The separately generated 22-second synthetic demo was verified with a full decode and FFprobe: 360x640, 15 fps, H.264/yuv420p, AAC stereo at 48 kHz, 22 seconds. Audio measured -17.7 LUFS integrated and -1.6 dB true peak. This is not a quality benchmark for actual dialogue or agent reasoning. No local ASR model or live Claude/Codex agent invocation was tested. Full-resolution production quality is not guaranteed by the preview checks.

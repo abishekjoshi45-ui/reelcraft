@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReelCraft Editor"
+  short_description: "Edit raw footage into timed motion-graphics reels"
+  default_prompt: "Edit my full raw video with ReelCraft, match graphics to speech, and return a verified MP4."

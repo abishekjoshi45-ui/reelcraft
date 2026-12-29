@@ -1,0 +1,13 @@
+[
+ [0,2,"play","Playback","Start the video","",0.40],
+ [2,4,"interrupt","Playback","Interrupted","",2.50],
+ [4,6,"lock","Screen active","Screen locked","",4.80],
+ [6,8,"card","$","Payment example","",6.55],
+ [8,10,"title","Edit your video","आफ्नो भिडियो","",8.40],
+ [10,12,"underline","Learn locally","No upload needed","",10.40],
+ [12,14,"offer","Demo mode","Three steps","Example project",12.50],
+ [14,16,"choices","Preview","Export","Choose your workflow",14.50],
+ [16,18,"check","Ready","तैयार है","",16.50],
+ [18,20,"timer","Two seconds","Timing test","",18.50],
+ [20,22,"cta","Try the demo","Open project","Synthetic example",20.80]
+]
